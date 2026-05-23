@@ -1,0 +1,7 @@
+{
+  "item.supplybyairdrop.flare_gun": "Flare Gun",
+  "item.supplybyairdrop.flare": "Signal Flare",
+  "block.supplybyairdrop.supply_crate": "Supply Crate",
+  "container.supplybyairdrop.crate": "Supply Crate",
+  "itemGroup.supplybyairdrop": "Supply by Airdrop"
+}

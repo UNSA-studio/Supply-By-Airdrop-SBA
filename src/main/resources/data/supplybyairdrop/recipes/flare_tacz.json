@@ -1,0 +1,11 @@
+{
+  "type": "tacz:gun_smith_table",
+  "ingredients": [
+    { "item": "minecraft:paper" },
+    { "item": "minecraft:gunpowder" },
+    { "item": "minecraft:red_dye" }
+  ],
+  "result": {
+    "item": "supplybyairdrop:flare"
+  }
+}
